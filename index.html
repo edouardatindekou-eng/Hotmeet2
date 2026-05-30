@@ -15,7 +15,25 @@
   <link rel="stylesheet" href="styles.css"/>
 </head>
 <body>
-  <header id="navbar-root" role="banner"></header>
+  <header id="navbar-root" role="banner">
+    <div class="logo">hotmeet</div>
+    <!-- Bouton hamburger -->
+    <div class="menu-btn" onclick="toggleMenu()">
+        ☰
+    </div>
+
+    <!-- Menu -->
+    <nav id="menu">
+      <a href="#">home page</a>
+      <a href="#">Profile</a>
+      <a href="#">Messages</a>
+      <a href="#">Premium</a>
+      <a href="#">signup</a>
+      <a href="#">login</a>
+      <a href="#">logout</a>
+      <a href="#">Discovery</a>
+    </nav>
+  </header>
   <main id="page-root" class="page-wrapper" role="main"></main>
   <div id="footer-root"></div>
   <div id="modal-root" role="dialog" aria-modal="true"></div>
